@@ -96,7 +96,7 @@
         </h1>
         <div class="bio-body" style="overflow:hidden;">
           <p>
-            Hi! I am Haoran, an MS student at the <a href="https://www.ml.cmu.edu/">Machine Learning Department</a> of <a href="https://www.cmu.edu/">Carnegie Mellon University</a>. My research focuses on building intelligent agents that can learn from rich contexts and reason over long horizons to execute complex tasks. Toward this goal, my work develops novel architectures for foundation models and reinforcement learning algorithms to improve their reasoning.
+            Hi! I am Haoran, an MS student at the <a href="https://www.ml.cmu.edu/">Machine Learning Department</a> of <a href="https://www.cmu.edu/">Carnegie Mellon University</a>.
           </p>
           <p>
             Previously, I have been fortunate to work with <a href="https://www.cs.cmu.edu/~rsalakhu/">Prof. Ruslan Salakhutdinov</a> at <a href="https://soothlabs.com/">Sooth Labs</a>, <a href="https://www.cs.jhu.edu/~ayuille/">Prof. Alan Yuille</a> at <a href="https://www.jhu.edu/">Johns Hopkins University</a>, and <a href="https://www.huaxiuyao.io/">Prof. Huaxiu Yao</a> at <a href="https://www.unc.edu/">UNC</a>.
@@ -134,6 +134,33 @@
       </div>
     </div>
   </section>
+</div>
+
+<div class="wrapper">
+  <div id="vision" class="vision">
+    <p>
+      My research goal is to build <strong>intelligent agents that can learn from rich contexts and reason over long horizons</strong> to execute complex tasks. Toward this goal, I develop novel architectures for foundation models and reinforcement learning algorithms to improve their reasoning. My work so far follows three threads:
+    </p>
+    <h2>Scaling to long contexts</h2>
+    <p>An agent's history grows with every step, so its model has to stay reliable at lengths far beyond those it was trained on.</p>
+    <ul>
+      <li><a href="https://arxiv.org/abs/2602.05258">CoPE</a> <span class="vision-venue">arXiv 2026</span> soft-clips the low-frequency components of RoPE, extending LLM length generalization to 256k context.</li>
+      <li><a href="https://arxiv.org/abs/2505.20444">HoPE</a> <span class="vision-venue">NeurIPS 2025</span> designs a hybrid position embedding that keeps vision-language models effective on long videos.</li>
+    </ul>
+    <h2>Grounding in retrieved knowledge</h2>
+    <p>More context only helps when a model knows how much to retrieve and when to trust it.</p>
+    <ul>
+      <li><a href="https://arxiv.org/abs/2407.05131">RULE</a> <span class="vision-venue">EMNLP 2024</span> calibrates how many contexts to retrieve and teaches medical VLMs not to over-rely on them.</li>
+      <li><a href="https://arxiv.org/abs/2410.13085">MMed-RAG</a> <span class="vision-venue">ICLR 2025</span> adapts retrieval and context selection to different medical domains, making VLMs more factual.</li>
+    </ul>
+    <h2>Reasoning over rich, imperfect signals</h2>
+    <p>Real-world context is noisy and incomplete, and often leaves the key relations unstated.</p>
+    <ul>
+      <li><a href="https://arxiv.org/abs/2409.13621">SemDI</a> <span class="vision-venue">EMNLP 2024</span> infers causal relations between events from their surrounding context, without external knowledge.</li>
+      <li><a href="https://arxiv.org/abs/2404.01165">LITE</a> <span class="vision-venue">COLM 2024</span> models ecosystems with multimodal LLMs despite missing features and distribution shifts.</li>
+      <li><a href="https://arxiv.org/abs/2502.05561">DMI</a> <span class="vision-venue">SIGIR 2026</span> uses diffusion to distill a user's diverse interests from coarse, noisy behavior representations.</li>
+    </ul>
+  </div>
 </div>
 
 <div class="page-content">
