@@ -7,8 +7,8 @@
     var SPEED = 0.25;           // px per frame at 60 fps
     var SIZE = 2;
     var LINK = 140;             // max distance for a link, px
-    var NODE_ALPHA = 0.45;
-    var LINE_ALPHA = 0.18;
+    var NODE_ALPHA = 0.27;
+    var LINE_ALPHA = 0.11;
     var REPEL = 120;            // pointer reach, px
 
     var canvas = document.createElement('canvas');

@@ -1,8 +1,9 @@
 /* Homepage styles. The particle background is drawn by js/bg.js.
    Most desktop sizes are the phone sizes at 0.8x; phones (<= 600px) restore the full sizes at the end.
-   Body text follows blankcheng.github.io: Inter 400, 15.5px, #333, default font smoothing. */
+   Body text is Crimson Pro 400; its x-height is small, so its sizes run larger than a sans would need.
+   Labels, dates and nav are B612 Mono. */
 :root {
-    --bg: #f7f7f4;
+    --bg: #fafaf8;
     --ink: #15171c;
     --text: #333;
     --soft: #59606b;
@@ -10,7 +11,7 @@
     --rule: #e2e2dd;
     --accent: #9b3022;
     --link: #2f3e9e;
-    --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+    --mono: 'B612 Mono', ui-monospace, Menlo, monospace;
     --col: 880px;
     --gutter: 24px;
     --photo: 272px;
@@ -25,9 +26,9 @@ body {
     margin: 0;
     background-color: var(--bg);
     color: var(--text);
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-size: 15.5px;
-    line-height: 1.65;
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-size: 18px;
+    line-height: 1.5;
     overflow-x: hidden;
 }
 
@@ -101,9 +102,9 @@ a:hover {
 .hero-name {
     color: var(--ink);
     font-weight: 600;
-    font-size: 38px;
+    font-size: 43px;
     line-height: 1.08;
-    letter-spacing: -.025em;
+    letter-spacing: -.01em;
 }
 .hero-title {
     font-family: var(--mono);
@@ -175,7 +176,7 @@ li.indented::before {
     content: attr(data-date);
     position: absolute;
     left: 0;
-    top: 2px;
+    top: 6px;
     font-family: var(--mono);
     font-size: 11px;
     font-variant-numeric: tabular-nums;
@@ -195,7 +196,7 @@ li.indented strong { font-weight: 600; }
 .pub-list p > strong > a {
     color: var(--ink);
     font-weight: 600;
-    font-size: 17px;
+    font-size: 19.5px;
     text-decoration: none;
 }
 .pub-list p > strong > a:hover { color: var(--link); }
@@ -203,8 +204,8 @@ li.indented strong { font-weight: 600; }
     text-decoration: none;
     border-bottom: 1.5px solid currentColor;
 }
-.pub-authors { color: var(--soft); font-size: 14px; }
-.pub-venue { color: var(--faint); font-size: 13.5px; }
+.pub-authors { color: var(--soft); font-size: 16.5px; }
+.pub-venue { color: var(--faint); font-size: 16px; }
 .pub-venue strong {
     font-family: var(--mono);
     font-size: 12px;
@@ -313,13 +314,13 @@ li.indented strong { font-weight: 600; }
 @media (max-width: 600px) {
     :root { --gutter: 16px; }
     [id] { scroll-margin-top: 20px; }
-    body { font-size: 16.5px; }
+    body { font-size: 19px; }
     .site-header .wrapper { padding-top: 16px; }
     /* five links: spread them across the full width so they stay on one line */
     .site-nav { flex: 1; }
     .site-nav .trigger { justify-content: space-between; gap: 2px 8px; }
     .site-nav .page-link { font-size: 11px; letter-spacing: .02em; }
-    .hero-name { font-size: 34px; }
+    .hero-name { font-size: 39px; }
     .hero-title { font-size: 14px; margin-top: 14px; }
     .md-heading { gap: 12px; font-size: 14px; margin: 56px 0 20px; }
     #bio .md-heading { margin-top: 40px; }
@@ -328,9 +329,9 @@ li.indented strong { font-weight: 600; }
     li.indented::before { position: static; display: block; font-size: 14px; }
     .pub-list { margin-top: 20px; }
     .pub-list p { margin-bottom: 20px; padding-left: 16px; }
-    .pub-list p > strong > a { font-size: 18px; }
-    .pub-authors { font-size: 16px; }
-    .pub-venue { font-size: 15.5px; }
+    .pub-list p > strong > a { font-size: 20.5px; }
+    .pub-authors { font-size: 18px; }
+    .pub-venue { font-size: 17.5px; }
     .pub-venue strong { font-size: 14px; }
     #academicservices .label { margin-top: 10px; font-size: 13.5px; }
     #academicservices ul { padding-left: 20px; margin-top: 4px; }
