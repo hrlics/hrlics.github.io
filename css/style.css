@@ -1,7 +1,7 @@
 /* Homepage styles. The particle background is drawn by js/bg.js.
    Most desktop sizes are the phone sizes at 0.8x; phones (<= 600px) restore the full sizes at the end.
-   Body text is Crimson Pro 450; its strokes are thin and its x-height small, so it is set heavier and
-   larger than a sans would need.
+   Body text is Crimson Pro 350, with 500 for names, titles and emphasis; its x-height is small,
+   so it is set larger than a sans would need.
    Labels, dates and nav are B612 Mono. */
 :root {
     --bg: #fafaf8;
@@ -29,13 +29,14 @@ body {
     color: var(--text);
     font-family: 'Crimson Pro', Georgia, serif;
     font-size: 20px;
-    font-weight: 450;
+    font-weight: 350;
     line-height: 1.5;
     overflow-x: hidden;
 }
 
 h1, h2, p, ul { margin: 0; padding: 0; }
 img { max-width: 100%; }
+b, strong { font-weight: 500; }
 
 a {
     color: var(--link);
@@ -103,7 +104,7 @@ a:hover {
 .intro-text { min-width: 0; }
 .hero-name {
     color: var(--ink);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 46px;
     line-height: 1.08;
     letter-spacing: -.01em;
@@ -184,7 +185,7 @@ li.indented::before {
     font-variant-numeric: tabular-nums;
     color: var(--faint);
 }
-li.indented strong { font-weight: 600; }
+li.indented strong { font-weight: 500; }
 
 .pub-list { margin-top: 16px; }
 .pub-list p {
@@ -197,7 +198,7 @@ li.indented strong { font-weight: 600; }
 .pub-list p:hover { border-left-color: var(--accent); }
 .pub-list p > strong > a {
     color: var(--ink);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 21.5px;
     text-decoration: none;
 }
@@ -230,7 +231,7 @@ li.indented strong { font-weight: 600; }
     margin-top: 3px;
 }
 #academicservices li { margin-bottom: 2px; }
-#academicservices li b { font-weight: 600; }
+#academicservices li b { font-weight: 500; }
 
 /* ---------- Footer ---------- */
 .site-footer { padding: 45px 0 35px; }
