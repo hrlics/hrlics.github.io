@@ -4,7 +4,7 @@
    so it is set larger than a sans would need.
    Labels, dates and nav are B612 Mono. */
 :root {
-    --bg: #fafaf8;
+    --bg: #ffffff;
     --ink: #15171c;
     --text: #26282d;
     --soft: #4d545e;
